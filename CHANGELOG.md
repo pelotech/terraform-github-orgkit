@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.4.1](https://github.com/pelotech/terraform-github-orgkit/compare/v0.4.0...v0.4.1) (2026-12-09)
+
+
+### Chores
+
+* **deps:** bump flake-parts from `024633c` to `ea2630b` ([#38](https://github.com/pelotech/terraform-github-orgkit/issues/38)) ([28a6a4e](https://github.com/pelotech/terraform-github-orgkit/commit/28a6a4e7c130bae6be9aaad99c1dda5c6909558d))
+* **deps:** bump nixpkgs from `1c89083` to `2786a2a` ([#48](https://github.com/pelotech/terraform-github-orgkit/issues/48)) ([8bffe6e](https://github.com/pelotech/terraform-github-orgkit/commit/8bffe6e2766edffd0e405951d2afdd05f087da85))
+* **deps:** bump treefmt-nix from `0d6d739` to `b7b56d3` ([#47](https://github.com/pelotech/terraform-github-orgkit/issues/47)) ([60f0c97](https://github.com/pelotech/terraform-github-orgkit/commit/60f0c97ba156ca3efb4ed04d0d84f6478b93b686))
+* **deps:** update cachix/install-nix-action action to v32 ([#39](https://github.com/pelotech/terraform-github-orgkit/issues/39)) ([6664243](https://github.com/pelotech/terraform-github-orgkit/commit/66642431340c2b40a2a12d4fb4eee03ea76c5122))
+* **deps:** update dependency hashicorp/terraform to v1.17.3 ([#45](https://github.com/pelotech/terraform-github-orgkit/issues/45)) ([41c3e55](https://github.com/pelotech/terraform-github-orgkit/commit/41c3e55fd10461e6be64fef7a56132cffebf9341))
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([#51](https://github.com/pelotech/terraform-github-orgkit/issues/51)) ([eaf2922](https://github.com/pelotech/terraform-github-orgkit/commit/eaf29225e655dbc96ea0fd8406d84d719f8fef31))
+* **renovate:** group non-major github-actions and pre-commit updates ([#50](https://github.com/pelotech/terraform-github-orgkit/issues/50)) ([0435b26](https://github.com/pelotech/terraform-github-orgkit/commit/0435b262e59b5b3e28c0b0f2c3a460c7fada6883))
+
 ## [0.4.0](https://github.com/pelotech/terraform-github-orgkit/compare/v0.3.1...v0.4.0) (2026-11-11)
 
 
