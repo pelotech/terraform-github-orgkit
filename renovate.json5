@@ -14,6 +14,18 @@
       matchDatasources: ["terraform-provider"],
       matchPackageNames: ["integrations/github"],
       groupName: "integrations/github",
-    }
+    },
+    {
+      description: "Group non-major GitHub Actions updates; majors stay separate to surface breaking changes",
+      matchManagers: ["github-actions"],
+      matchUpdateTypes: ["minor", "patch", "digest", "pin", "pinDigest"],
+      groupName: "github-actions",
+    },
+    {
+      description: "Group non-major pre-commit hook updates; majors stay separate to surface breaking changes",
+      matchManagers: ["pre-commit"],
+      matchUpdateTypes: ["minor", "patch", "digest", "pin", "pinDigest"],
+      groupName: "pre-commit hooks",
+    },
   ],
 }
